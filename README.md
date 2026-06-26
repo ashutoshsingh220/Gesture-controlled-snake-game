@@ -52,10 +52,8 @@ This approach avoids the need for a custom trained gesture model while keeping t
 - `snake game.py`: main game loop, UI rendering, gameplay state, and menu flow
 - `gesture_controller.py`: webcam capture, hand tracking, direction detection, and preview window
 - `mediapipe_compat.py`: compatibility helper for MediaPipe imports
-- `gesture_utils.py`: shared utility helpers
 - `highscore.txt`: stores the best score between sessions
 - `music/`: background and event audio files
-- `photos/`: image assets from earlier visual iterations
 
 ## Installation
 
@@ -64,7 +62,7 @@ Create and activate a virtual environment, then install the dependencies:
 ```powershell
 python -m venv .venv
 .venv\Scripts\Activate
-pip install pygame opencv-python mediapipe
+pip install -r requirements.txt
 ```
 
 ## Run the Game
@@ -86,4 +84,4 @@ python "snake game.py"
 
 - Good lighting improves gesture detection quality.
 - If webcam preview feels slow, close other apps that may be using the camera.
-- The repository also contains some older experimental AI-training files from an earlier pipeline, but the final playable version uses direct hand landmark tracking.
+- The final version uses direct hand landmark tracking instead of a trained gesture model.

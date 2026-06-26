@@ -1,8 +1,0 @@
-opencv-python
-mediapipe==0.10.14
-tensorflow==2.16.1
-scikit-learn
-pandas
-numpy
-matplotlib
-seaborn
